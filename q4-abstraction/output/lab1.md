@@ -1,0 +1,7 @@
+# Lab 1 Scores
+| Student | Score |
+| --- | --- |
+| Ama | 88 |
+| Kwame | 76 |
+| Esi | 92 |
+Records: 3 | Generated on 2026-12-28
